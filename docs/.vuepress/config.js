@@ -3,17 +3,13 @@ module.exports = {
   // 网站的标题
   title: "Clean Architecture 中文",
   // 上下文根
-  base: "/doc-cleanarch/",
+  base: "/CleanArchitectureZHbyGdut_yy/",
   themeConfig: {
-    // 假定是 GitHub. 同时也可以是一个完整的 GitLab URL
-    repo: "gdut-yy/Clean-Architecture-zh",
-    // 自定义仓库链接文字。默认从 `themeConfig.repo` 中自动推断为
-    // "GitHub"/"GitLab"/"Bitbucket" 其中之一，或是 "Source"。
+    // GitHub 仓库地址，页面右上角会显示链接
+    repo: "keye3tuido/CleanArchitectureZHbyGdut_yy",
     repoLabel: "Github",
-    // 以下为可选的编辑链接选项
-    // 假如你的文档仓库和项目本身不在一个仓库：
-    docsRepo: "gdut-yy/Clean-Architecture-zh",
-    // 假如文档放在一个特定的分支下：
+    // 文档仓库配置，用于"编辑此页"链接
+    docsRepo: "keye3tuido/CleanArchitectureZHbyGdut_yy",
     docsBranch: "master/docs",
     // 默认是 false, 设置为 true 来启用
     editLinks: true,
@@ -21,6 +17,7 @@ module.exports = {
     editLinkText: "帮助我们改善此页面！",
     // 最后更新时间
     lastUpdated: "Last Updated",
+    // 原项目作者：https://github.com/gdut-yy
     // 最大深度
     sidebarDepth: 2,
     // 导航栏

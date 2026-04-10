@@ -4,6 +4,8 @@
   <img src="./cover.jpg"/>
 </div>
 
+> 本书翻译来自 [gdut-yy](https://github.com/gdut-yy)，原始仓库：[Clean-Architecture-zh](https://github.com/gdut-yy/Clean-Architecture-zh)。本站仅做个人阅读部署，内容版权归原作者所有。
+
 ## 目录
 
 - [第一部分 概述](part1.md)
